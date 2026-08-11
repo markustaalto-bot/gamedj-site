@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Version history — Game DJ</title>
+<meta name="description" content="Every Game DJ release and what changed in it — new features, fixes and platform builds, newest first.">
+<link rel="canonical" href="https://gamedj.net/changelog.html">
+<link rel="alternate" hreflang="en" href="https://gamedj.net/changelog.html">
+<link rel="alternate" hreflang="fi" href="https://gamedj.net/fi/changelog.html">
+<link rel="alternate" hreflang="x-default" href="https://gamedj.net/changelog.html">
+<script src="lang.js"></script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+<link rel="icon" type="image/png" sizes="32x32" href="/assets/favicon-32.png">
+<link rel="icon" type="image/png" sizes="16x16" href="/assets/favicon-16.png">
+<link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Game DJ">
+<meta property="og:image" content="https://gamedj.net/assets/icon-1024.png">
+<meta property="og:image:width" content="1024">
+<meta property="og:image:height" content="1024">
+<meta name="twitter:card" content="summary_large_image">
+</head>
+<body>
+
+<header class="nav">
+  <div class="wrap nav-inner">
+    <a href="index.html" class="logo">
+      <img class="logo-mark" src="/assets/logo.png" alt="" width="28" height="28">
+      Game DJ
+    </a>
+    <nav class="nav-links">
+      <a href="index.html#tour" class="hide-sm">Features</a>
+      <a href="docs.html" class="hide-sm">Guide</a>
+      <a href="pricing.html">Pricing</a>
+      <span class="lang-switch"><a data-lang="en" href="/changelog.html">EN</a><a data-lang="fi" href="/fi/changelog.html">FI</a></span>
+      <a href="download.html" class="btn btn-primary" style="padding:9px 18px;">Download</a>
+    </nav>
+  </div>
+</header>
+
+<main class="wrap docs-layout">
+  <aside class="docs-nav">
+    <strong>Versions</strong>
+    <a href="#v018">0.1.8 — current</a>
+    <a href="#v017">0.1.7</a>
+    <a href="#v016">0.1.6</a>
+    <a href="#v015">0.1.5</a>
+    <a href="#v014">0.1.4</a>
+    <a href="#v013">0.1.3</a>
+    <a href="#v012">0.1.2</a>
+    <a href="#v011">0.1.1</a>
+  </aside>
+
+  <div class="docs-body">
+    <h1 style="font-size:38px; margin-bottom:10px;">Version history</h1>
+    <p class="lede">Every Game DJ release, newest first. The app updates itself in the background, so you're normally on the latest version already — this page is here for when you want to know what actually changed.</p>
+
+    <div class="note">
+      <p><strong>How updates work:</strong> new versions download quietly while you work and install the next time you restart the app. Nothing to download by hand before a game.</p>
+    </div>
+
+    <h2 id="v018">0.1.8 <span style="color:var(--muted); font-weight:500;">· 11 August 2026</span></h2>
+    <h3>Announcements</h3>
+    <ul>
+      <li><strong>Match times are read like a clock.</strong> The announcer now says <em>"at one thirty"</em> instead of <em>"at one minute thirty seconds"</em> — shorter, and much closer to how a real announcer reads a game clock.</li>
+      <li>A whole minute reads as <em>"one flat"</em>, and single-digit seconds keep their zero: <em>"one oh five"</em>.</li>
+      <li>Football is unchanged: it still announces the minute in play, as in <em>"7 minutes"</em>.</li>
+    </ul>
+
+    <h2 id="v017">0.1.7 <span style="color:var(--muted); font-weight:500;">· 18 July 2026</span></h2>
+    <h3>New</h3>
+    <ul>
+      <li><strong>Line-up announcements.</strong> Read a team's roster out loud straight from the match panel — import the players once and the announcement builds itself.</li>
+      <li><strong>Editable speech.</strong> Adjust the wording of a generated announcement before it plays, without touching the templates.</li>
+    </ul>
+    <h3>Builds</h3>
+    <ul>
+      <li>An Intel Mac build is published alongside Apple Silicon, so older Macs get updates too.</li>
+      <li>The Windows build is locked to x64.</li>
+    </ul>
+
+    <h2 id="v016">0.1.6 <span style="color:var(--muted); font-weight:500;">· 18 July 2026</span></h2>
+    <h3>Spotify on Windows</h3>
+    <ul>
+      <li>Normal mode now works on Windows: cue start and pause run through the system media controls, the same way they do on a Mac.</li>
+      <li>Seamless resume from pause — no restarting the track from the top.</li>
+      <li>Cue starts no longer leak a moment of the track's own intro before the cue point.</li>
+      <li>Per-app ducking through Core Audio, so the music drops under an announcement instead of the whole system volume.</li>
+      <li>Fixes for the queue race that could leave the next track stuck after a pause, and for the spike a fade could produce.</li>
+    </ul>
+    <h3>Also</h3>
+    <ul>
+      <li>Track lengths are fetched from Spotify, so the timeline shows real durations.</li>
+      <li>The app has its own icon, and the logo is in the top bar.</li>
+      <li>Windows installers are now built automatically on every release.</li>
+    </ul>
+
+    <h2 id="v015">0.1.5 <span style="color:var(--muted); font-weight:500;">· 17 July 2026</span></h2>
+    <ul>
+      <li>The licence view shows when your billing period ends, rather than a grace period.</li>
+      <li>Backend: a licence can no longer be issued twice, and the activation date is shown correctly.</li>
+    </ul>
+
+    <h2 id="v014">0.1.4 <span style="color:var(--muted); font-weight:500;">· 17 July 2026</span></h2>
+    <ul>
+      <li><strong>Manage your subscription from inside the app.</strong> Settings → General → License opens the Paddle customer portal — cancel, switch card, or download invoices without emailing anyone.</li>
+      <li>Device management made more reliable: the device list is stored on its own.</li>
+    </ul>
+
+    <h2 id="v013">0.1.3 <span style="color:var(--muted); font-weight:500;">· 17 July 2026</span></h2>
+    <ul>
+      <li>Spotify has named modes — normal and developer — so it's clear which one you're running.</li>
+    </ul>
+
+    <h2 id="v012">0.1.2 <span style="color:var(--muted); font-weight:500;">· 16 July 2026</span></h2>
+    <h3>New</h3>
+    <ul>
+      <li><strong>Match announcements.</strong> Sport-specific templates, editing of recorded events, and Excel export of the match log.</li>
+      <li><strong>Apple Music</strong> as a source, with a streaming button of its own.</li>
+    </ul>
+    <h3>Licensing</h3>
+    <ul>
+      <li>The full chain: offline licence core, 14-day trial, an online check against the backend, and Paddle checkout that activates the app automatically when payment clears.</li>
+      <li>Pricing page on the site, and an internal tool for issuing and managing licences.</li>
+    </ul>
+
+    <h2 id="v011">0.1.1 <span style="color:var(--muted); font-weight:500;">· 13 July 2026</span></h2>
+    <ul>
+      <li><strong>First public release.</strong> Soundboard with categories, cue points, fades and hotkeys, the timeline, and Spotify playback.</li>
+      <li>Automatic updates, and the Mac app is signed and notarised by Apple — it opens without security warnings.</li>
+    </ul>
+
+    <p style="margin-top:32px;"><a href="https://github.com/markustaalto-bot/game-dj-releases/releases">Installers for every version ↗</a></p>
+  </div>
+</main>
+
+<footer class="site">
+  <div class="wrap footer-inner">
+    <div>© 2026 Waver Corp Oy · <a href="mailto:gamedj@waveric.fi">gamedj@waveric.fi</a></div>
+    <div class="footer-links">
+      <a href="download.html">Download</a>
+      <a href="docs.html">Guide</a>
+      <a href="pricing.html">Pricing</a>
+      <a href="changelog.html">Version history</a>
+      <a href="terms.html">Terms</a>
+      <a href="privacy.html">Privacy</a>
+      <a href="refund.html">Refunds</a>
+    </div>
+  </div>
+</footer>
+
+</body>
+</html>

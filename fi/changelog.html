@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="fi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Versiohistoria — Game DJ</title>
+<meta name="description" content="Kaikki Game DJ:n versiot ja mitä kuhunkin on muutettu — uudet ominaisuudet, korjaukset ja alustaversiot, uusin ensin.">
+<link rel="canonical" href="https://gamedj.net/fi/changelog.html">
+<link rel="alternate" hreflang="en" href="https://gamedj.net/changelog.html">
+<link rel="alternate" hreflang="fi" href="https://gamedj.net/fi/changelog.html">
+<link rel="alternate" hreflang="x-default" href="https://gamedj.net/changelog.html">
+<script src="../lang.js"></script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../styles.css">
+<link rel="icon" type="image/png" sizes="32x32" href="/assets/favicon-32.png">
+<link rel="icon" type="image/png" sizes="16x16" href="/assets/favicon-16.png">
+<link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Game DJ">
+<meta property="og:image" content="https://gamedj.net/assets/icon-1024.png">
+<meta property="og:image:width" content="1024">
+<meta property="og:image:height" content="1024">
+<meta name="twitter:card" content="summary_large_image">
+</head>
+<body>
+
+<header class="nav">
+  <div class="wrap nav-inner">
+    <a href="index.html" class="logo">
+      <img class="logo-mark" src="/assets/logo.png" alt="" width="28" height="28">
+      Game DJ
+    </a>
+    <nav class="nav-links">
+      <a href="index.html#tour" class="hide-sm">Ominaisuudet</a>
+      <a href="docs.html" class="hide-sm">Ohjeet</a>
+      <a href="pricing.html">Hinta</a>
+      <span class="lang-switch"><a data-lang="en" href="/changelog.html">EN</a><a data-lang="fi" href="/fi/changelog.html">FI</a></span>
+      <a href="download.html" class="btn btn-primary" style="padding:9px 18px;">Lataa</a>
+    </nav>
+  </div>
+</header>
+
+<main class="wrap docs-layout">
+  <aside class="docs-nav">
+    <strong>Versiot</strong>
+    <a href="#v018">0.1.8 — nykyinen</a>
+    <a href="#v017">0.1.7</a>
+    <a href="#v016">0.1.6</a>
+    <a href="#v015">0.1.5</a>
+    <a href="#v014">0.1.4</a>
+    <a href="#v013">0.1.3</a>
+    <a href="#v012">0.1.2</a>
+    <a href="#v011">0.1.1</a>
+  </aside>
+
+  <div class="docs-body">
+    <h1 style="font-size:38px; margin-bottom:10px;">Versiohistoria</h1>
+    <p class="lede">Kaikki Game DJ:n versiot, uusin ensin. Sovellus päivittää itsensä taustalla, joten olet käytännössä aina uusimmassa versiossa — tämä sivu on sitä varten, kun haluat tietää mikä oikeasti muuttui.</p>
+
+    <div class="note">
+      <p><strong>Miten päivitykset toimivat:</strong> uudet versiot latautuvat hiljaa taustalla ja asentuvat, kun käynnistät sovelluksen seuraavan kerran. Mitään ei tarvitse ladata käsin ennen ottelua.</p>
+    </div>
+
+    <h2 id="v018">0.1.8 <span style="color:var(--muted); font-weight:500;">· 11.8.2026</span></h2>
+    <h3>Kuulutukset</h3>
+    <ul>
+      <li><strong>Peliaika kuulutetaan kellonaikatyylisesti.</strong> Kuuluttaja sanoo nyt <em>"ajassa yksi kolmekymmentä"</em> eikä <em>"ajassa yksi minuutti kolmekymmentä sekuntia"</em> — lyhyempi ja paljon lähempänä sitä, miten peliaika oikeasti luetaan.</li>
+      <li>Tasaminuutti kuuluu muodossa <em>"yksi tasan"</em>, ja alle kymmenen sekuntia säilyttää nollansa: <em>"yksi nolla viisi"</em>.</li>
+      <li>Jalkapallo ei muutu: siinä kuulutetaan edelleen käynnissä oleva minuutti, esimerkiksi <em>"7 minuuttia"</em>.</li>
+    </ul>
+
+    <h2 id="v017">0.1.7 <span style="color:var(--muted); font-weight:500;">· 18.7.2026</span></h2>
+    <h3>Uutta</h3>
+    <ul>
+      <li><strong>Kokoonpanokuulutukset.</strong> Lue joukkueen kokoonpano ääneen suoraan ottelunäkymästä — tuo pelaajat kerran, ja kuulutus rakentuu itsestään.</li>
+      <li><strong>Spiikkien muokkaus.</strong> Voit säätää valmiin kuulutuksen sanamuotoa ennen toistoa ilman että kajoat malleihin.</li>
+    </ul>
+    <h3>Buildit</h3>
+    <ul>
+      <li>Intel-Macille julkaistaan oma versio Apple Siliconin rinnalla, joten vanhemmatkin Macit saavat päivitykset.</li>
+      <li>Windows-buildi on lukittu x64:ksi.</li>
+    </ul>
+
+    <h2 id="v016">0.1.6 <span style="color:var(--muted); font-weight:500;">· 18.7.2026</span></h2>
+    <h3>Spotify Windowsilla</h3>
+    <ul>
+      <li>Normaali tila toimii nyt Windowsilla: cue-käynnistys ja tauko kulkevat järjestelmän mediaohjainten kautta samaan tapaan kuin Macilla.</li>
+      <li>Saumaton jatko tauolta — biisi ei ala enää alusta.</li>
+      <li>Cue-käynnistys ei enää päästä läpi hetkeä biisin omaa alkua ennen cue-pistettä.</li>
+      <li>Per-app-vaimennus Core Audion kautta: musiikki painuu kuulutuksen alle sen sijaan että koko koneen äänenvoimakkuus laskisi.</li>
+      <li>Korjattu jono-race, joka saattoi jättää seuraavan biisin jumiin tauon jälkeen, sekä feidauksen aiheuttama äänipiikki.</li>
+    </ul>
+    <h3>Lisäksi</h3>
+    <ul>
+      <li>Biisien kestot haetaan Spotifysta, joten aikajanalla näkyvät oikeat pituudet.</li>
+      <li>Sovelluksella on oma ikoni, ja logo on yläpalkissa.</li>
+      <li>Windows-asennuspaketit rakentuvat automaattisesti jokaisessa julkaisussa.</li>
+    </ul>
+
+    <h2 id="v015">0.1.5 <span style="color:var(--muted); font-weight:500;">· 17.7.2026</span></h2>
+    <ul>
+      <li>Lisenssinäkymä näyttää laskutuskauden lopun armonajan sijaan.</li>
+      <li>Backend: samaa lisenssiä ei voi enää myöntää kahteen kertaan, ja päivämäärä näkyy oikein.</li>
+    </ul>
+
+    <h2 id="v014">0.1.4 <span style="color:var(--muted); font-weight:500;">· 17.7.2026</span></h2>
+    <ul>
+      <li><strong>Tilauksen hallinta sovelluksen sisältä.</strong> Asetukset → Yleiset → Lisenssi avaa Paddlen asiakasportaalin: peru tilaus, vaihda kortti tai lataa laskut ilman sähköpostittelua.</li>
+      <li>Laitehallinta luotettavammaksi: laitelista tallennetaan omaan avaimeensa.</li>
+    </ul>
+
+    <h2 id="v013">0.1.3 <span style="color:var(--muted); font-weight:500;">· 17.7.2026</span></h2>
+    <ul>
+      <li>Spotifylla on nimetyt tilat — normaali ja kehittäjätila — joten näet mitä on käytössä.</li>
+    </ul>
+
+    <h2 id="v012">0.1.2 <span style="color:var(--muted); font-weight:500;">· 16.7.2026</span></h2>
+    <h3>Uutta</h3>
+    <ul>
+      <li><strong>Ottelun kuulutus.</strong> Lajikohtaiset mallit, kirjattujen tapahtumien muokkaus ja ottelupäiväkirjan Excel-vienti.</li>
+      <li><strong>Apple Music</strong> lähteeksi ja oma suoratoistopainike.</li>
+    </ul>
+    <h3>Lisensointi</h3>
+    <ul>
+      <li>Koko ketju: offline-lisenssiydin, 14 päivän kokeilu, online-tarkistus backendiä vasten ja Paddle-kassa, joka aktivoi sovelluksen automaattisesti maksun mentyä läpi.</li>
+      <li>Hinnoittelusivu sivustolle ja sisäinen työkalu lisenssien luontiin ja hallintaan.</li>
+    </ul>
+
+    <h2 id="v011">0.1.1 <span style="color:var(--muted); font-weight:500;">· 13.7.2026</span></h2>
+    <ul>
+      <li><strong>Ensimmäinen julkinen versio.</strong> Soundboard kategorioineen, cue-pisteet, feidaukset ja pikanäppäimet, aikajana sekä Spotify-toisto.</li>
+      <li>Automaattipäivitykset, ja Mac-sovellus on Applen allekirjoittama ja notarisoima — se aukeaa ilman turvavaroituksia.</li>
+    </ul>
+
+    <p style="margin-top:32px;"><a href="https://github.com/markustaalto-bot/game-dj-releases/releases">Kaikkien versioiden asennuspaketit ↗</a></p>
+  </div>
+</main>
+
+<footer class="site">
+  <div class="wrap footer-inner">
+    <div>© 2026 Waver Corp Oy · <a href="mailto:gamedj@waveric.fi">gamedj@waveric.fi</a></div>
+    <div class="footer-links">
+      <a href="download.html">Lataa</a>
+      <a href="docs.html">Ohjeet</a>
+      <a href="pricing.html">Hinta</a>
+      <a href="changelog.html">Versiohistoria</a>
+      <a href="terms.html">Ehdot</a>
+      <a href="privacy.html">Tietosuoja</a>
+      <a href="refund.html">Palautukset</a>
+    </div>
+  </div>
+</footer>
+
+</body>
+</html>

@@ -45,7 +45,8 @@
 <main class="wrap docs-layout">
   <aside class="docs-nav">
     <strong>Versions</strong>
-    <a href="#v018">0.1.8 — current</a>
+    <a href="#v019">0.1.9 — current (Mac)</a>
+    <a href="#v018">0.1.8</a>
     <a href="#v017">0.1.7</a>
     <a href="#v016">0.1.6</a>
     <a href="#v015">0.1.5</a>
@@ -62,6 +63,21 @@
     <div class="note">
       <p><strong>How updates work:</strong> new versions download quietly while you work and install the next time you restart the app. Nothing to download by hand before a game.</p>
     </div>
+
+    <h2 id="v019">0.1.9 <span style="color:var(--muted); font-weight:500;">· 27 November 2026</span></h2>
+    <p>Released for macOS. Windows stays on 0.1.8 for now.</p>
+    <h3>Spotify (signed-in mode)</h3>
+    <ul>
+      <li><strong>Start times work again.</strong> Spotify changed how it handles the start position, so every track began from the top regardless of its cue point. Tracks now start from the cue again, with no added delay.</li>
+      <li>If Spotify ever ignores the start position again, Game DJ notices, briefly mutes, jumps to the cue and restores the volume on its own.</li>
+      <li><strong>Playlists load again.</strong> Updated for Spotify's 2026 developer-mode changes. Spotify now only lets apps read playlists you own or collaborate on, and Game DJ says so clearly for any other playlist.</li>
+    </ul>
+    <h3>Fixes</h3>
+    <ul>
+      <li>Starting a new track during a fade-out no longer leaves the new track silent.</li>
+      <li>Pressing two pads in quick succession can no longer cut the second track short.</li>
+      <li>Stop pressed right after starting a track now reliably stops it.</li>
+    </ul>
 
     <h2 id="v018">0.1.8 <span style="color:var(--muted); font-weight:500;">· 11 August 2026</span></h2>
     <h3>Announcements</h3>
